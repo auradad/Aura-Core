@@ -1,0 +1,40 @@
+name: AuraCore
+version: ${version}
+main: info.auradad.auracore.AuraCorePlugin
+api-version: '1.21'
+author: Aura Dad
+website: https://auradad.info
+softdepend:
+  - PlaceholderAPI
+  - Vault
+commands:
+  auracore:
+    description: Main AuraCore control command.
+    aliases: [acore, aura]
+    permission: auracore.admin
+  announce:
+    description: Manage and send announcements.
+    aliases: [ann]
+    permission: auracore.announce
+  profile:
+    description: Open a clean player profile menu.
+    aliases: [pinfo]
+  note:
+    description: Staff notes for player records.
+    permission: auracore.notes
+permissions:
+  auracore.admin:
+    default: op
+  auracore.announce:
+    default: op
+  auracore.notes:
+    default: op
+  auracore.notes.remove:
+    default: op
+  auracore.staff:
+    default: op
+
+  auracore.maintenance.bypass:
+    default: op
+  auracore.maintenance.toggle:
+    default: op

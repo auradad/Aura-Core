@@ -1,0 +1,33 @@
+# AuraCore configuration
+# Developer: Aura Dad (@aura.dad) - Discord
+# Business Inquiries: mail@auradad.info
+
+storage:
+  file: auracore.db
+
+maintenance:
+  enabled: false
+  bypass-permission: "auracore.maintenance.bypass"
+  kick-online-players: true
+  block-chat: true
+  block-commands: true
+  allowed-commands:
+    - "/login"
+    - "/register"
+    - "/discord"
+  kick-message: |
+    <gradient:#ff4d6d:#ffc2cc><bold>Server Maintenance</bold></gradient>
+    <dark_gray>━━━━━━━━━━━━━━━━━━━━</dark_gray>
+    <gray>The server is currently being updated.</gray>
+    <gray>Please check back shortly.</gray>
+  command-blocked: "<red>You cannot use commands while maintenance mode is active."
+  chat-blocked: "<red>Chat is paused while maintenance mode is active."
+  broadcast-enabled: "<gradient:#ff4d6d:#ffc2cc><bold>Maintenance</bold></gradient> <dark_gray>»</dark_gray> <gray>Maintenance mode has been <red>enabled</red>. Non-staff players are being removed."
+  broadcast-disabled: "<gradient:#7cff8b:#d8ffd8><bold>Maintenance</bold></gradient> <dark_gray>»</dark_gray> <gray>Maintenance mode has been <green>disabled</green>."
+
+discord-webhook:
+  enabled: false
+  url: ""
+
+profile:
+  cache-seconds: 90

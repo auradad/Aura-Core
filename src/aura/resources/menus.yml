@@ -1,0 +1,3 @@
+profile-title: "<dark_gray>Profile: <white>{player}"
+admin-title: "<gradient:#6d7cff:#9fd7ff><bold>AuraCore Panel</bold></gradient>"
+notes-title: "<dark_gray>Notes: <white>{player}"

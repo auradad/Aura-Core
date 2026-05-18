@@ -1,0 +1,34 @@
+announcements:
+  welcome:
+    enabled: true
+    startup-delay-seconds: 60
+    interval-seconds: 300
+    world: "*"
+    permission: ""
+    type: chat
+    message:
+      - ""
+      - "<dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+      - "<gradient:#6d7cff:#9fd7ff><bold>AuraCore</bold></gradient> <white>is running cleanly."
+      - "<gray>Use <aqua>/profile</aqua> to view polished player stats and records."
+      - "<dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    hover: "<gray>Built as a public utility showcase plugin.\n<aqua>Click to visit Aura Dad.</aqua>"
+    click: "https://auradad.info"
+    sound:
+      enabled: true
+      name: "UI_BUTTON_CLICK"
+      volume: 0.35
+      pitch: 1.4
+
+  tip:
+    enabled: true
+    startup-delay-seconds: 120
+    interval-seconds: 420
+    world: "*"
+    permission: ""
+    type: actionbar
+    message: "<gradient:#ffe27a:#ffffff><bold>Tip</bold></gradient> <gray>Staff can use <white>/auracore</white> for the control panel."
+    hover: "<gray>Actionbar announcements support MiniMessage and legacy & color codes."
+    click: "suggest:/auracore"
+    sound:
+      enabled: false
